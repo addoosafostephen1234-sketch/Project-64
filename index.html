@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to My Website</h1>
+  <p>This is my first website built on Acode!</p>
+  <button onclick="showMessage()">Click Me</button>
+
+  <script src="script.js"></script>
+</body>
+</html><section id="about">
+  <h2>About Me</h2>
+  <img src=Snapchat-445601959="Stephen Osafo Addo" width="200">
+  <p>Hello! My name is <strong>Stephen Osafo Addo</strong>. 
+    I’m an Industrial Engineering student who loves learning about 
+     technology, data, and design.Passionate about data optimaztion and Industrial operations.I enjoy using tools like 
+     <strong>Microsoft Excel</strong>, <strong>SolidWorks</strong>, 
+     and <strong>Octave</strong> to solve real-world problems.
+     Fluent in English and other Ghanaian languages such as Twi and Ga 
+  </p>
+</section><section id="projects">
+  <h2>My Projects</h2>
+  <ul>
+    <li>Microsoft Excel Automation Project</li>
+    <li>SolidWorks Design Project</li>
+    <li>Octave Data Analysis Project</li>
+  </ul>
+</section><section id="projects" style="padding: 30px; font-family: Arial, sans-serif;">
+  <h2 style="text-align: center; color: #333;">First Year Design Project</h2>
+  
+  <div style="max-width: 700px; margin: 20px auto; background-color: #f9f9f9; padding: 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+    <h3 style="color: #d23c3c;">Drawing Table – EliteCrafters Group</h3>
+    <p>
+      As the <strong>team plant</strong> of the <strong>EliteCrafters Group</strong>, we proposed a 
+      <strong>multi-purpose drawing table</strong> for Engineering students at KNUST. 
+      This idea came from observing the challenges students face carrying heavy and bulky 
+      drawing boards to class almost every day for Technical Drawing lessons.
+    </p>
+  </div>
+</section><section id="projects" style="padding: 40px; background: #f5f5f5;">
+  <h2 style="text-align: center; font-size: 2em; color: #222; margin-bottom: 30px;">
+    My Engineering Projects
+  </h2>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+    <!-- Project 1 -->
+    <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s;">
+      <h3 style="color: #0066cc;">Multi-Purpose Drawing Table</h3>
+      <p><strong>Team:</strong> EliteCrafters Group</p>
+      <p><strong>Institution:</strong> KNUST</p>
+      <p>Our team designed a multi-purpose drawing table to make it easier for engineering students to carry and use their drawing tools. The table doubles as a study desk and a drawing board, reducing the burden of carrying bulky equipment.</p>
+      <ul>
+        <li>Portable and durable</li>
+        <li>Enhances convenience for technical drawing lessons</li>
+        <li>Improves student productivity and organization</li>
+      </ul>
+    </div>
+
+    <!-- Project 2 -->
+    <div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s;">
+      <h3 style="color: #0066cc;">Engineering in Society: Improving Waste Management in Sowutuom</h3>
+      <p>This project focused on addressing poor solid waste management practices in the Sowutuom community. We researched the causes, evaluated collection methods, and proposed practical solutions to promote a cleaner environment.</p>
+      <ul>
+        <li>Encouraged community participation in waste sorting</li>
+        <li>Suggested improved waste collection systems</li>
+        <li>Promoted environmental awareness among residents</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Add a hover animation
+  document.querySelectorAll("#projects div[style*='box-shadow']").forEach(card => {
+    card.addEventListener("mouseover", () => {
+      card.style.transform = "translateY(-5px)";
+      card.style.boxShadow = "0 6px 12px rgba(0,0,0,0.15)";
+    });
+    card.addEventListener("mouseout", () => {
+      card.style.transform = "translateY(0)";
+      card.style.boxShadow = "0 4px 8px rgba(0,0,0,0.1)";
+    });
+  });
+</script><div style="background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s;">
+  <h3 style="color: #0066cc;">Engineering in Society: Improving Waste Management in Sowutuom</h3>
+  <p>
+    This project focused on addressing poor solid waste management practices in the Sowutuom community. 
+    We studied the causes of improper waste disposal, assessed existing collection methods, and proposed 
+    effective solutions to promote a cleaner and more sustainable environment.
+  </p>
+  <ul style="list-style-type: none; padding: 0;">
+    <li style="display: flex; align-items: center; margin-bottom: 8px;">
+      <div style="width: 20px; height: 20px; background: green; border-radius: 4px; margin-right: 10px;"></div>
+      <span><strong>Green Bin:</strong> for organic and biodegradable waste.</span>
+    </li>
+    <li style="display: flex; align-items: center; margin-bottom: 8px;">
+      <div style="width: 20px; height: 20px; background: blue; border-radius: 4px; margin-right: 10px;"></div>
+      <span><strong>Blue Bin:</strong> for plastic waste and recyclables.</span>
+    </li>
+    <li style="display: flex; align-items: center; margin-bottom: 8px;">
+      <div style="width: 20px; height: 20px; background: yellow; border-radius: 4px; margin-right: 10px;"></div>
+      <span><strong>Yellow Bin:</strong> for metals and cans.</span>
+    </li>
+  </ul>
+  <p>
+    We also encouraged active community participation and environmental education campaigns to ensure the sustainability of the proposed waste management system.
+  </p><section id="skills" style="padding: 40px; background: #fff;">
+  <h2 style="text-align:center; color:#222;">Skills</h2>
+  <ul id="skills-list" style="list-style-type: none; padding: 0; max-width: 600px; margin: 20px auto;">
+    <li class="skill-item">Strong technical and problem-solving skills</li>
+    <li class="skill-item">Skilled in Microsoft Excel and PowerPoint presentations</li>
+    <li class="skill-item">Good leadership skills and effective teamwork abilities</li>
+  </ul>
+</section>
+
+<style>
+  .skill-item {
+    background: #0066cc;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+  }
+
+  .skill-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    background: #004c99;
+  }
+</style>
+</div><!-- Contact Section -->
+<section id="contact" style="padding: 50px; background-color: #e0f7fa; text-align: center;">
+  <h2 style="font-size: 32px; margin-bottom: 20px;">Contact Me</h2>
+
+  <!-- Contact Details -->
+  <div style="font-size: 18px; margin-bottom: 30px;">
+    <p>📧 Email: 
+      <a href="mailto:addoosafostephen1234@gmail.com" style="color: #0077b6; text-decoration: none;">
+        addoosafostephen1234@gmail.com
+      </a>
+    </p>
+    <p>📞 Phone: 
+      <a href="tel:+233509931663" style="color: #0077b6; text-decoration: none;">
+        0509931663
+      </a>
+    </p>
+    <!-- Social Media Links -->
+    <p style="margin-top: 10px;">
+      🔗 Connect: 
+      <a href="https://www.linkedin.com/in/stephen-osafo-addo" target="_blank" style="color: #0077b6; text-decoration: none;">LinkedIn</a> | 
+      <a href="#" target="_blank" style="color: #0077b6; text-decoration: none;">GitHub</a> | 
+      <a href="#" target="_blank" style="color: #0077b6; text-decoration: none;">Twitter</a>
+    </p>
+  </div>
+
+  <!-- Contact Form -->
+  <form style="max-width: 500px; margin: 0 auto; text-align: left;">
+    <label for="name" style="display:block; margin-bottom:5px;">Name</label>
+    <input type="text" id="name" name="name" style="width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc;">
+
+    <label for="email" style="display:block; margin-bottom:5px;">Email</label>
+    <input type="email" id="email" name="email" style="width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc;">
+
+    <label for="message" style="display:block; margin-bottom:5px;">Message</label>
+    <textarea id="message" name="message" rows="5" style="width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:1px solid #ccc;"></textarea>
+
+    <button type="submit" style="background-color:#0077b6; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer;">
+      Send Message
+    </button>
+  </form>
+</section>
